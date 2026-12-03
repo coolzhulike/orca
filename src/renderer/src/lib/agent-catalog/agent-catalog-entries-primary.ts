@@ -94,6 +94,13 @@ export function primaryAgentCatalogEntries(): AgentCatalogEntry[] {
       homepageUrl: 'https://deepseek-harness.github.io/deepseek-harness/'
     },
     {
+      id: 'coolzhu',
+      label: 'CoolzhuAgent',
+      cmd: 'coolzhu-cli',
+      searchAliases: ['coolzhu', 'coolzhu-cli'],
+      homepageUrl: 'https://github.com/coolzhulike/coolzhuagent'
+    },
+    {
       id: 'qoder',
       label: translate('auto.lib.agent.catalog.qoder_label', 'Qoder CLI'),
       cmd: 'qodercli',

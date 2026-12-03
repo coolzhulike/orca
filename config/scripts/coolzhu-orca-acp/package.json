@@ -1,0 +1,11 @@
+{
+  "name": "coolzhu-orca-acp",
+  "version": "0.1.0",
+  "private": true,
+  "bin": {
+    "coolzhu-orca-acp": "./bridge.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

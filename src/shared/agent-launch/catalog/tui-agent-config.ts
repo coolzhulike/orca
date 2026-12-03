@@ -303,6 +303,12 @@ const TUI_AGENT_CONFIG_SOURCE: Record<TuiAgent, TuiAgentConfigSource> = {
     // Why: Windows Muse reads console input records (crossterm), so an Enter landing mid-paste stays in its draft (#43126).
     windowsInputRecordPasteNewline: 'alt-enter'
   },
+  coolzhu: {
+    detectCmd: 'coolzhu-orca-acp',
+    launchCmd:
+      'coolzhu-cli --legacy-runtime --permission-mode=read-only --allowed-tools=read_file,glob_search,grep_search',
+    promptInjectionMode: 'stdin-after-start'
+  },
   dsh: {
     detectCmd: 'dsh-tui',
     detectCmdAliases: ['dst'],
